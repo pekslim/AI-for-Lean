@@ -24,7 +24,6 @@ A curated collection of AI tools built and designed for personal productivity, s
 | :--- | :--- | :--- | :--- | :--- |
 | **[Gemini Notebook](https://notebooklm.google)** | Source-grounded Q&A, interactive citations, multi-format studio outputs (slides, podcasts, explainer videos, mind maps, quizzes), and Python code execution sandbox. | Up to 100 notebooks (Free) or 500 notebooks (Pro); 50 sources/notebook (Free) or 300 sources/notebook (Pro). Supports PDFs, websites/URLs, Google Docs/Slides/Sheets, YouTube videos, audio, images, text, and `.md` files. | Audio Overviews (AI podcasts), Video Overviews (explainers), Mind Maps, PDF slide decks, infographics, quizzes, flashcards, study guides, PDF reports, spreadsheets (XLSX), editable presentations (PPTX), docs (DOCX, MD, TXT), CSV, JSON, and calendar files (ICS). | Free basic tier; Google AI Pro for Education ($15.00–$24.00/user/month); premium Workspace editions. |
 
----
 
 ### Deep Dive 
 
@@ -60,7 +59,7 @@ Unlike general AI chatbots that rely on broad predictive training data, Gemini N
 
 </details>
 
-
+---
 
 ## <a name="2-meeting-intelligence-transcription--workspace-automation"></a> 2. Meeting Intelligence, Transcription & Workspace Automation
 Best for real-time capture of synchronous virtual or in-person communications, generating transcription-grounded summaries, action items, and triggering workflow automation.
@@ -72,7 +71,10 @@ Best for real-time capture of synchronous virtual or in-person communications, g
 | **[Gemini in Google Meet](https://workspace.google.com/solutions/ai/)** | Automated bot-free note-taking ("Take notes for me"), live transcription, next-steps extraction, and multi-language translated captions. | Native to Google Meet on web and mobile; deeply integrated with Google Workspace (Calendar, Gmail, Docs, Drive). | Saves summaries and action items as Google Docs in Google Drive and attaches the notes directly to Google Calendar invites. | Included with Google Workspace Business plans ($7–$22/user/mo) or requires an eligible Google AI plan / "AI Expanded Access" add-on. |
 | **[Otter.ai](https://otter.ai/)** | Calendar-scheduled transcription bot (OtterPilot), real-time speaker identification, cross-meeting AI Chat queries, and CRM updates. | Zoom, Google Meet, Microsoft Teams on web, desktop (Mac/Windows), mobile (iOS/Android), and Chrome extension. | Direct sync with Salesforce, HubSpot, Slack, Jira, Notion, Asana, Greenhouse, and Glean. Exposes meeting data via an MCP server. | Free Basic (300 min/mo, 30-min conversation cap). Paid plans start at $8.33/user/mo (Pro) and $19.99/user/mo (Business). Custom Enterprise pricing. |
 
-### Deep Dive: Zoom My Notes & ZoomMate
+### Deep Dive
+
+<details>
+<summary><b>Zoom My Notes</b></summary>
 
 #### Core Moat and Strategic Differentiation
 Integrated natively into Zoom Workplace, My Notes offers real-time personal transcription and AI-enriched summaries across Zoom, Teams, Google Meet, and in-person discussions without requiring third-party bot invitations. Bypassing platform constraints by capturing system-level and microphone audio directly on the device, it provides an isolated digital workspace where notes remain exclusive to the user rather than being automatically shared with meeting hosts. Furthermore, its synergy with the ZoomMate agentic workspace turns transcripts into an active workspace where users can run advanced cross-application workflows and complete complex post-meeting tasks automatically.
@@ -99,9 +101,12 @@ Integrated natively into Zoom Workplace, My Notes offers real-time personal tran
 
 [↩ Back to Category Table](#2-meeting-intelligence-transcription--workspace-automation) | [↩ Back to Categories Index](#categories)
 
+</details>
+
 ---
 
-### Deep Dive: Gemini in Google Meet ("Take notes for me")
+<details>
+<summary><b>Gemini in Google Meet</b></summary>
 
 #### Core Moat and Strategic Differentiation
 Operating natively inside Google Meet on both web and mobile, Gemini delivers completely bot-free note-taking that automatically archives structured summaries and next steps directly into Google Drive as Google Docs. It leverages Google’s foundational speech models to identify and transcribe multi-accented conversations while supporting real-time captions and speech translation in over 70 languages. Its unique visual moat is its ability to automatically capture presentation slides or screen shares and embed them as screenshots in the meeting recap doc, providing complete visual context without manual capture.
@@ -127,9 +132,12 @@ Operating natively inside Google Meet on both web and mobile, Gemini delivers co
 
 [↩ Back to Category Table](#2-meeting-intelligence-transcription--workspace-automation) | [↩ Back to Categories Index](#categories)
 
+</details>
+
 ---
 
-### Deep Dive: Otter.ai (Otter Meeting Agent)
+<details>
+<summary><b>Otter.ai</b></summary>
 
 #### Core Moat and Strategic Differentiation
 Otter.ai distinguishes itself as a specialized conversational knowledge engine that goes beyond transcription to act as a collaborative central intelligence hub across Teams, Meet, and Zoom. Its core moat is Otter AI Chat, which allows users to perform natural-language queries across their entire multi-meeting history, extracting trends and answering questions across months of conversations. By exposing transcripts through Model Context Protocol (MCP) server endpoints, Otter allows external AI assistants (like Claude and ChatGPT) to directly utilize meeting context to write code, draft proposals, and complete engineering tasks.
@@ -156,6 +164,8 @@ Otter.ai distinguishes itself as a specialized conversational knowledge engine t
 
 [↩ Back to Category Table](#2-meeting-intelligence-transcription--workspace-automation) | [↩ Back to Categories Index](#categories)
 
+</details>
+
 ---
 
 ## <a name="3-continuous-context--local-activity-capture"></a> 3. Continuous Context & Local Activity Capture
@@ -166,7 +176,10 @@ Best for background-running engines designed to capture continuous desktop visua
 |---|---|---|---|---|
 | **[Screenpipe](https://screenpipe.com/)** | 24/7 continuous local recording of desktop screen, mic, and system audio to create an indexable, queryable context layer for AI. | Captures screen accessibility tree with OCR screenshots fallback, and system audio. Stores locally in SQLite, MP4, and MD files. | On-device MLX/DirectML PII scrubbing, URL and app exclusion lists, custom recording schedules, and zero-knowledge encryption at rest. | Source-available CLI is free. Prebuilt desktop app is free (basic trial) or paid: Basic ($21/mo), Business ($42/seat/mo), Enterprise ($150/mo). |
 
-### Deep Dive: Screenpipe
+### Deep Dive
+
+<details>
+<summary><b>Screenpipe</b></summary>
 
 #### Core Moat and Strategic Differentiation
 Screenpipe sets itself apart by running as an always-on, local-first background engine that continuously records every visual and audit trace across your operating system, storing it in a local SQLite database. Bypassing naive continuous screen recording (which causes massive CPU drain and data duplication), it monitors OS-level window events, mouse clicks, and accessibility trees, falling back to OCR screenshot captures only when active changes occur. Its primary technical moat is providing an open-port API (3030) and an MCP server that turns your continuous computer history into a secure context layer queryable by modern developer tools like Claude and Codex.
@@ -193,3 +206,5 @@ Screenpipe sets itself apart by running as an always-on, local-first background 
 * **Data Privacy:** Local-first architecture by default. SQLite data sits strictly under `~/.screenpipe`. Review the [Screenpipe Security Architecture Documentation](https://screenpipe.com/security/architecture) for full encryption-at-rest specifications.
 
 [↩ Back to Category Table](#3-continuous-context--local-activity-capture) | [↩ Back to Categories Index](#categories)
+
+</details>
