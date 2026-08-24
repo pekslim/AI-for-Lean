@@ -24,7 +24,10 @@ A curated collection of AI tools built and designed for personal productivity, s
 
 ---
 
-### Gemini Notebook
+### Deep Dive 
+
+<details>
+<summary><b>Gemini Notebook</b></summary>
 
 #### Core Moat and Strategic Differentiation
 Unlike general AI chatbots that rely on broad predictive training data, Gemini Notebook establishes a true "bounded knowledge base" where responses are strictly grounded in user-provided documents, featuring precise inline citations that eliminate hallucinations. Powered by Gemini 3.5 and the Antigravity engine, its primary competitive advantage is the integration of a secure cloud computer that programmatically writes and executes Python code directly in chat to perform deep data analysis and complex calculations. Furthermore, its ability to automatically synthesize multi-format sources into dynamic, structured studio assets (such as Audio/Video Overviews, mind maps, and interactive quizzes) transforms static archives into an active, collaborative research partner.
@@ -50,5 +53,7 @@ Unlike general AI chatbots that rely on broad predictive training data, Gemini N
 
 ---
 
-*   [↩ Back to Research, Knowledge Management & Document Analysis Table](#research-knowledge-management--document-analysis)
+*   [↩ Back to Table](#research-knowledge-management--document-analysis)
 *   [↩ Back to Categories Index](#categories)
+
+</details>
